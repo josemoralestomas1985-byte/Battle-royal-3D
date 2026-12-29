@@ -11,14 +11,15 @@ Battle Royale 3D en tercera persona para jugar en el móvil, en horizontal, sin 
 
 ## Controles
 
-- **Joystick izquierdo:** moverte; empújalo a fondo para **esprintar**. En ordenador, Mayúsculas para esprintar.
-- **Arrastrar en la parte derecha de la pantalla:** girar la cámara y apuntar.
+- **Joystick izquierdo:** andar a ritmo normal; solo **esprintas** si lo adelantas a fondo del todo. En ordenador, Mayúsculas para esprintar.
+- **Arrastrar en la parte derecha de la pantalla:** girar la cámara y mirar mucho más arriba y más abajo.
+- **🎯 APUNTAR (mantener):** como en Call of Duty, pasas a mirar en primera persona por la mira de tu arma, con zoom y mucha más precisión según el arma y su rareza —el francotirador trae visor con retícula, el rifle mira de 2x, la ballesta mira telescópica—; apuntando te mueves más lento y al soltar vuelves a tercera persona. En ordenador, mantén la tecla C.
 - **DISPARO:** disparar (mantén para el rifle; toca a cada tiro con pistola, escopeta y francotirador).
 - **COGER:** recoger el botín cercano. **CURAR:** usar un botiquín.
 - **⇄ CAMBIAR:** rotar entre las armas de tu mochila. **🎒 MOCHILA:** ver tus armas, elegir la de en mano y usar piezas.
 - **⚒️ FUSIONAR:** aparece cuando llevas dos armas iguales; fúndelas en la rareza siguiente.
 - **⛶ PANTALLA COMPLETA:** al pulsar **JUGAR** el juego pide pantalla completa y horizontal; con este botón, visible en el menú y durante la partida, puedes entrar o salir cuando quieras. Si Chrome no lo permite, instálalo como app: Chrome > tres puntos ⋮ > **Instalar y crear acceso directo**, y abrirá a pantalla completa siempre.
-- En ordenador: WASD, arrastrar con el ratón, espacio para disparar, E coger, H curar, Q cambiar, F fusionar, I mochila, 1-6 elegir arma.
+- En ordenador: WASD, arrastrar con el ratón (o flechas arriba/abajo para mirar), espacio para disparar, C mantener para apuntar por la mira, E coger, H curar, Q cambiar, F fusionar, I mochila, 1-6 elegir arma.
 
 ## Armas, rarezas y fusión
 
