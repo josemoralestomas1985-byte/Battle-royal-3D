@@ -5,8 +5,8 @@ Battle Royale 3D en tercera persona para jugar en el móvil, en horizontal, sin 
 ## Cómo se juega
 
 1. El avión cruza el mapa: pulsa **SALTAR** cuando quieras, mira cómo se aleja, cae en caída libre hasta que se abre el paracaídas y dirige el descenso con el joystick viendo el pueblo desde arriba.
-2. Al aterrizar, busca botín: armas, botiquines, munición, chaleco y piezas. **Abre las puertas 🚪 de las casas**: dentro hay suelo, muebles y botín, y las mejores armas están escondidas ⭐ en casas lejanas y rincones apartados del mapa: cuanto más difícil de encontrar, mejor arma y rareza.
-3. Sobrevive a los 19 rivales de la máquina y mantente dentro de la zona, que se cierra en 7 fases con pared azul visible.
+2. Al aterrizar, busca botín: armas, botiquines, munición, chaleco y piezas. **Abre las puertas 🚪 de las casas y edificios**: dentro hay suelo, muebles y botín en cada planta, y las mejores armas están escondidas ⭐ en casas lejanas y rincones apartados del mapa: cuanto más difícil de encontrar, mejor arma y rareza.
+3. Sobrevive a los **39 rivales** de la máquina —**40 jugadores en total**— y mantente dentro de la zona, que se cierra en 7 fases con pared azul visible. Los saltos van repartidos por la ruta del avión y la zona cierra con calma para que la partida sea entretenida sin acabarse demasiado rápido.
 4. Gana el último en pie. Tu mejor puesto, bajas y victorias quedan guardados en el móvil.
 
 ## Controles
@@ -25,6 +25,7 @@ Battle Royale 3D en tercera persona para jugar en el móvil, en horizontal, sin 
 - **⇄ CAMBIAR:** rotar entre las armas de tu mochila. **🎒 MOCHILA:** ver tus armas, elegir la de en mano y usar piezas.
 - **⚒️ FUSIONAR:** aparece cuando llevas dos armas iguales; fúndelas en la rareza siguiente.
 - **⚙️ OPCIONES:** botón bien visible junto a **JUGAR** en la pantalla de inicio, que ahora cabe entera en horizontal en pantallas bajas; ahí eliges el modo del botón de apuntar y los **gráficos**: **Realista** (por defecto, con sombras suaves del sol, materiales con rugosidad y texturas de hierba, asfalto, tejas y madera) o **Rendimiento** (sin sombras y menor resolución, más fluido si tu móvil va justo).
+- **🧍 MI AVATAR:** en el menú, personaliza tu personaje con vista previa 3D giratoria: tono de piel, peinado, color de pelo, conjunto de ropa y color de acento, con botón 🎲 aleatorio. Se guarda en tu móvil y así te verás en cada partida.
 - **⛶ PANTALLA COMPLETA:** al pulsar **JUGAR** el juego pide pantalla completa y horizontal; con este botón, visible en el menú y durante la partida, puedes entrar o salir cuando quieras. Si Chrome no lo permite, instálalo como app: Chrome > tres puntos ⋮ > **Instalar y crear acceso directo**, y abrirá a pantalla completa siempre.
 - En ordenador: WASD, arrastrar con el ratón (o flechas arriba/abajo para mirar), espacio para disparar, C apuntar por la mira según el modo, X agacharse, Z tumbarse, V saltar, E coger, G abrir puerta, O opciones, H curar, Q cambiar, F fusionar, I mochila, L linterna, 1-6 elegir arma.
 
@@ -60,14 +61,20 @@ Cada arma aparece con una **rareza** —básica (blanco), especial (verde), rara
 
 **Piezas específicas de cada arma:** por el mapa hay **silenciadores** 🤫 (mucho menos ruido: los rivales te oyen solo de cerca), **culatas** 🪵 (menos retroceso y dispersión), **cargadores grandes** 📦 (+50%), **miras mejoradas** 🔭 (más zoom y precisión), **empuñaduras** ✊ (dispara y recarga más rápido) y **cañones largos** 📏 (más alcance y daño). Cada pieza solo sirve para su arma concreta —por ejemplo, «Silenciador para Rifle»—: al recogerla se equipa en esa arma si la llevas; si aún no la tienes, queda guardada en la mochila y se equipa sola cuando la cojas. Se ven en el HUD y en la mochila, y **se conservan al fusionar**. Además quedan las piezas genéricas 🔧 de la mochila, que mejoran un atributo del arma en mano. Los rivales también recogen armas de rarezas variadas, abren puertas y fusionan las suyas.
 
-## Casas, puertas y escaleras (v14)
+## Avatar, 40 jugadores y edificios (v15)
 
-Las **22 casas se pueden entrar** y todas tienen **planta baja amueblada, planta alta y tejado-terraza**:
+- **🧍 Tu avatar a tu manera:** desde el menú, **MI AVATAR** abre una vista previa 3D que puedes girar arrastrando. Elige tono de piel, peinado (corto, rapado, melena, coleta o gorra), color de pelo, conjunto de ropa (Explorador, Urbano, Desierto, Táctico negro o Deportivo) y color de acento, o pulsa 🎲 **ALEATORIO**. Al guardar queda en tu móvil para las siguientes partidas.
+- **Personas realistas:** tú y los **39 rivales** sois personajes humanos con cara, pelo, ropa con textura, chaleco, mochila y manos que agarran el arma, cada rival con su aspecto y su nombre. De cerca se ven con todo el detalle; a media y larga distancia se simplifican solos (nivel de detalle por distancia) para que el juego siga fluido en el móvil.
+- **40 jugadores en total, de momento:** saltos repartidos por la ruta del avión con destinos variados por el mapa, más botín acorde al número de jugadores y a las plantas de los edificios, y zona con tiempos más largos: en simulación quedan unos 35 vivos a los 2 minutos, unos 17 a los 4, unos 6 a los 6 y el final se decide hacia los 7-9 minutos.
+
+## Casas, edificios, puertas y escaleras
+
+Los **22 edificios se pueden entrar**: **9 casas de 1 piso, 8 de 2 plantas, 4 edificios de 3 plantas y 1 de 4 plantas** (los altos, en el pueblo; las casas bajas, también fuera). Cada planta tiene su **forma y estilo propio** —salón, cocina, dormitorio, oficina, tienda, bar, taller o biblioteca— con tabique, muebles, colores y botín propios:
 
 - **Puertas a elegir en ⚙️ OPCIONES → 🚪 Puertas de las casas:** **Automáticas** (por defecto: se abren solas al acercarte y se cierran al alejarte, con un sonido suave) o **Manuales** (aparece el botón **ABRIR/CERRAR PUERTA** al estar cerca y decides tú). La elección se guarda con el resto de opciones. Las paredes y la puerta cerrada bloquean el paso y los disparos; los rivales también abren puertas si te persiguen dentro.
-- **Escalera interior convencional** en cada casa, con peldaños, barandilla y hueco en el suelo de arriba: súbela y bájala caminando con el joystick. Arriba hay cama, escritorio, armario, ventana y botín en muchas casas.
-- **Escalera vertical exterior** en la pared este de cada casa: acércate y empuja el joystick **hacia la casa** para trepar al tejado; empuja **hacia fuera** para bajar. Arriba sales a la terraza, con parapeto, pérgola y botín en algunas casas: buen sitio para vigilar, pero la zona y los rivales te ven igual. Puedes saltar desde el tejado y caer al suelo sin daño extra.
-- El HUD indica dónde estás: planta alta, escalera, escalera vertical o tejado. Posturas, apuntado, disparo, linterna y zona funcionan igual en planta alta y tejado.
+- **Escalera interior convencional planta a planta** en cada edificio con más de un piso, con peldaños, barandilla y hueco en el suelo de arriba: súbela y bájala caminando con el joystick hasta la última planta. En cada planta hay ventana y botín.
+- **Escalera vertical exterior** en la pared este de cada edificio: acércate y empuja el joystick **hacia la casa** para trepar al tejado; empuja **hacia fuera** para bajar. Arriba sales a la terraza, con parapeto, pérgola y botín en algunas casas: buen sitio para vigilar, pero la zona y los rivales te ven igual. Puedes saltar desde el tejado y caer al suelo sin daño extra.
+- El HUD indica dónde estás: planta 2, 3 o 4, escalera, escalera vertical o tejado. Posturas, apuntado, disparo, linterna y zona funcionan igual en cualquier planta y en el tejado.
 
 ## Técnica y límites honestos
 
