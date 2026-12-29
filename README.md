@@ -23,7 +23,7 @@ Battle Royale 3D en tercera persona para jugar en el móvil, en horizontal, sin 
 - **COGER:** recoger el botín cercano. **CURAR:** usar un botiquín.
 - **⇄ CAMBIAR:** rotar entre las armas de tu mochila. **🎒 MOCHILA:** ver tus armas, elegir la de en mano y usar piezas.
 - **⚒️ FUSIONAR:** aparece cuando llevas dos armas iguales; fúndelas en la rareza siguiente.
-- **⚙️ OPCIONES:** botón bien visible junto a **JUGAR** en la pantalla de inicio, que ahora cabe entera en horizontal en pantallas bajas; ahí eliges el modo del botón de apuntar.
+- **⚙️ OPCIONES:** botón bien visible junto a **JUGAR** en la pantalla de inicio, que ahora cabe entera en horizontal en pantallas bajas; ahí eliges el modo del botón de apuntar y los **gráficos**: **Realista** (por defecto, con sombras suaves del sol, materiales con rugosidad y texturas de hierba, asfalto, tejas y madera) o **Rendimiento** (sin sombras y menor resolución, más fluido si tu móvil va justo).
 - **⛶ PANTALLA COMPLETA:** al pulsar **JUGAR** el juego pide pantalla completa y horizontal; con este botón, visible en el menú y durante la partida, puedes entrar o salir cuando quieras. Si Chrome no lo permite, instálalo como app: Chrome > tres puntos ⋮ > **Instalar y crear acceso directo**, y abrirá a pantalla completa siempre.
 - En ordenador: WASD, arrastrar con el ratón (o flechas arriba/abajo para mirar), espacio para disparar, C apuntar por la mira según el modo, X agacharse, Z tumbarse, V saltar, E coger, G abrir puerta, O opciones, H curar, Q cambiar, F fusionar, I mochila, 1-6 elegir arma.
 
@@ -56,7 +56,7 @@ Cada arma aparece con una **rareza** —básica (blanco), especial (verde), rara
 ## Técnica y límites honestos
 
 - Un solo `index.html` con Three.js desde CDN (única dependencia externa): la primera vez necesita conexión para cargar el motor 3D; después queda en caché.
-- Ligero a propósito para móviles sencillos: pocos polígonos, geometría instanciada, niebla que limita la distancia de dibujo, sombras simples bajo los personajes y resolución limitada. Cielo con degradado y sol, casas con puerta que se abre, interior con suelo y muebles, tejado que se oculta al entrar, chimenea y porche, árboles de dos copas, partículas de viento en la caída e impactos con polvo y fogonazo.
+- Motor gráfico realista para móvil: **sombras suaves reales** del sol que siguen al jugador (casas, árboles, rocas y personajes proyectan sombra), materiales estándar con rugosidad, texturas procedurales generadas en el propio juego —hierba y tierra en el terreno, asfalto en las carreteras, tejas en los tejados, madera en troncos y puertas, piedra en rocas y montañas—, lago con agua animada que refleja la luz, nubes suaves a la deriva, halo del sol, niebla atmosférica y gradación de color de cine. Sin archivos externos ni postprocesado pesado: geometría instanciada y resolución limitada para cuidar los FPS. En ⚙️ OPCIONES puedes cambiar a **Rendimiento** (sin sombras) si tu móvil va justo. Cielo con degradado y sol, casas con puerta que se abre, interior con suelo y muebles, tejado que se oculta al entrar, chimenea y porche, árboles de dos copas, partículas de viento en la caída e impactos con polvo y fogonazo.
 - Los rivales son de la máquina: no hay juego en línea contra personas reales.
 - Si un móvil muy justo va lento, cierra otras apps y juega en horizontal con el brillo moderado.
 
