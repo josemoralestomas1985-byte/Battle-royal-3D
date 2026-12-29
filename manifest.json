@@ -1,0 +1,32 @@
+{
+  "name": "Último en pie 3D — Battle Royale",
+  "short_name": "Último en pie 3D",
+  "description": "Battle royale 3D en tercera persona: salta del avión, recoge armas, entra en la zona y sé el último de 20 en pie.",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#79b5d9",
+  "theme_color": "#79b5d9",
+  "icons": [
+    {
+      "src": "battle3d-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "battle3d-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "battle3d-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
