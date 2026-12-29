@@ -5,7 +5,7 @@ Battle Royale 3D en tercera persona para jugar en el móvil, en horizontal, sin 
 ## Cómo se juega
 
 1. El avión cruza el mapa: pulsa **SALTAR** cuando quieras, mira cómo se aleja, cae en caída libre hasta que se abre el paracaídas y dirige el descenso con el joystick viendo el pueblo desde arriba.
-2. Al aterrizar, busca botín: armas, botiquines, munición, chaleco y piezas 🔧.
+2. Al aterrizar, busca botín: armas, botiquines, munición, chaleco y piezas. **Abre las puertas 🚪 de las casas**: dentro hay suelo, muebles y botín, y las mejores armas están escondidas ⭐ en casas lejanas y rincones apartados del mapa: cuanto más difícil de encontrar, mejor arma y rareza.
 3. Sobrevive a los 19 rivales de la máquina y mantente dentro de la zona, que se cierra en 7 fases con pared azul visible.
 4. Gana el último en pie. Tu mejor puesto, bajas y victorias quedan guardados en el móvil.
 
@@ -13,17 +13,22 @@ Battle Royale 3D en tercera persona para jugar en el móvil, en horizontal, sin 
 
 - **Joystick izquierdo:** andar a ritmo normal; solo **esprintas** si lo adelantas a fondo del todo. En ordenador, Mayúsculas para esprintar.
 - **Arrastrar en la parte derecha de la pantalla:** girar la cámara y mirar mucho más arriba y más abajo.
-- **🎯 APUNTAR (mantener):** como en Call of Duty, pasas a mirar en primera persona por la mira de tu arma, con zoom y mucha más precisión según el arma y su rareza —el francotirador trae visor con retícula, el rifle mira de 2x, la ballesta mira telescópica—; apuntando te mueves más lento y al soltar vuelves a tercera persona. En ordenador, mantén la tecla C.
+- **Cámara en tercera persona estilo Fortnite:** cerca y baja, con el personaje grande a la izquierda de la pantalla y el centro libre para ver y apuntar; al esprintar se abre un poco y si hay una pared o casa detrás se acerca para no meterse dentro. Al apuntar pasa a primera persona por la mira, como hasta ahora.
+- **🧎 AGACHARSE:** te mueves más lento y con menos ruido, disparas con más precisión y los rivales te detectan peor. Pulsa otra vez para ponerte de pie.
+- **🌿 TUMBARSE:** te arrastras despacio, con mucha más precisión y mucha menos detección; en las **zonas de hierba alta** del mapa, tumbado casi no te ven. Al esprintar a fondo o saltar te levantas.
+- **⬆ SALTO:** saltar en el suelo (también te levanta si estás agachado o tumbado).
+- **🎯 APUNTAR, dos modos en ⚙️ OPCIONES** (se guardan en el móvil): **Modo 1**, botón colocable donde quieras —en Opciones, «Mover botón APUNTAR», arrástralo a cualquier parte y guarda la posición— y conmutador: pulsas y se queda apuntando, pulsas otra vez y deja de apuntar. **Modo 2**, botón junto al joystick izquierdo: manténlo pulsado para apuntar y al soltar deja de apuntar. En los dos modos, al apuntar mueves la vista arrastrando en el lado derecho de la pantalla, en primera persona por la mira de tu arma como en Call of Duty, con zoom y mucha más precisión según el arma y su rareza —francotirador y rifle de precisión con visor y retícula, rifles con mira de 2x, ballesta con mira telescópica—; apuntando te mueves más lento. En ordenador, tecla C según el modo elegido.
+- **🚪 ABRIR/CERRAR PUERTA:** aparece al acercarte a la puerta de una casa. No se atraviesan paredes ni puertas cerradas; dentro de las casas hay botín. Los rivales también abren puertas.
 - **DISPARO:** disparar (mantén para el rifle; toca a cada tiro con pistola, escopeta y francotirador).
 - **COGER:** recoger el botín cercano. **CURAR:** usar un botiquín.
 - **⇄ CAMBIAR:** rotar entre las armas de tu mochila. **🎒 MOCHILA:** ver tus armas, elegir la de en mano y usar piezas.
 - **⚒️ FUSIONAR:** aparece cuando llevas dos armas iguales; fúndelas en la rareza siguiente.
 - **⛶ PANTALLA COMPLETA:** al pulsar **JUGAR** el juego pide pantalla completa y horizontal; con este botón, visible en el menú y durante la partida, puedes entrar o salir cuando quieras. Si Chrome no lo permite, instálalo como app: Chrome > tres puntos ⋮ > **Instalar y crear acceso directo**, y abrirá a pantalla completa siempre.
-- En ordenador: WASD, arrastrar con el ratón (o flechas arriba/abajo para mirar), espacio para disparar, C mantener para apuntar por la mira, E coger, H curar, Q cambiar, F fusionar, I mochila, 1-6 elegir arma.
+- En ordenador: WASD, arrastrar con el ratón (o flechas arriba/abajo para mirar), espacio para disparar, C apuntar por la mira según el modo, X agacharse, Z tumbarse, V saltar, E coger, G abrir puerta, O opciones, H curar, Q cambiar, F fusionar, I mochila, 1-6 elegir arma.
 
 ## Armas, rarezas y fusión
 
-Hay **9 armas**, cada una con su cadencia, cargador, recarga, daño, alcance y sonido:
+Hay **13 armas**, cada una con su cadencia, cargador, recarga, daño, alcance y sonido:
 
 - **Pistola:** tiro a tiro, equilibrada. Empiezas con ella.
 - **Revólver:** tiro a tiro, daño alto, cargador de 6 y recarga lenta.
@@ -34,17 +39,23 @@ Hay **9 armas**, cada una con su cadencia, cargador, recarga, daño, alcance y s
 - **Ametralladora ligera:** automática y dispersa, cargador de 75, recarga muy lenta.
 - **Francotirador:** tiro a tiro, daño enorme y mucho alcance.
 - **Ballesta:** silenciosa, daño altísimo, un solo virote por recarga.
+- **Carabina:** automática y manejable, buena a media distancia.
+- **Fusil de asalto:** automático potente y de largo alcance.
+- **Rifle de precisión:** tiro a tiro, daño muy alto y visor; entre el rifle y el francotirador.
+- **Escopeta automática:** perdigones en automático, temible de cerca, recarga lenta.
+
+**Daño por zona del cuerpo:** la **cabeza** hace mucho más daño (×2,6: un francotirador o una ballesta pueden matar de un tiro), el **torso** daño normal y **brazos y piernas** menos (×0,55-0,6). El chaleco protege sobre todo el torso. Al impactar en la cabeza sale el aviso 🎯. Los rivales también te pueden dar en la cabeza, pero con menos probabilidad, para que sea justo.
 
 Cada arma aparece con una **rareza** —básica (blanco), especial (verde), rara (azul), legendaria (morado) o perfecta (dorado)— visible en el color de su haz de luz en el suelo, y con **mejoras aleatorias** de daño, velocidad de disparo, velocidad de recarga y tamaño de cargador (de 1 a 3 según la rareza). A más rareza, más daño, más cargador y recarga más rápida.
 
 **Fusión:** si llevas **dos armas del mismo tipo y la misma rareza**, aparece el botón **⚒️ FUSIONAR** y se funden en una de la rareza siguiente: 2 básicas → especial → rara → legendaria → **perfecta**, que es el tope y brilla en dorado. Al fusionar se conserva lo mejor de ambas armas y puede ganar una mejora nueva. Tu mochila guarda hasta **6 armas**.
 
-**Piezas 🔧:** se encuentran en el botín y, desde la mochila, cada una mejora un atributo concreto del arma que llevas en mano. Los rivales también recogen armas de rarezas variadas y fusionan las suyas.
+**Piezas específicas de cada arma:** por el mapa hay **silenciadores** 🤫 (mucho menos ruido: los rivales te oyen solo de cerca), **culatas** 🪵 (menos retroceso y dispersión), **cargadores grandes** 📦 (+50%), **miras mejoradas** 🔭 (más zoom y precisión), **empuñaduras** ✊ (dispara y recarga más rápido) y **cañones largos** 📏 (más alcance y daño). Cada pieza solo sirve para su arma concreta —por ejemplo, «Silenciador para Rifle»—: al recogerla se equipa en esa arma si la llevas; si aún no la tienes, queda guardada en la mochila y se equipa sola cuando la cojas. Se ven en el HUD y en la mochila, y **se conservan al fusionar**. Además quedan las piezas genéricas 🔧 de la mochila, que mejoran un atributo del arma en mano. Los rivales también recogen armas de rarezas variadas, abren puertas y fusionan las suyas.
 
 ## Técnica y límites honestos
 
 - Un solo `index.html` con Three.js desde CDN (única dependencia externa): la primera vez necesita conexión para cargar el motor 3D; después queda en caché.
-- Ligero a propósito para móviles sencillos: pocos polígonos, geometría instanciada, niebla que limita la distancia de dibujo, sombras simples bajo los personajes y resolución limitada. Cielo con degradado y sol, casas con tejado, chimenea y porche, árboles de dos copas, partículas de viento en la caída e impactos con polvo y fogonazo.
+- Ligero a propósito para móviles sencillos: pocos polígonos, geometría instanciada, niebla que limita la distancia de dibujo, sombras simples bajo los personajes y resolución limitada. Cielo con degradado y sol, casas con puerta que se abre, interior con suelo y muebles, tejado que se oculta al entrar, chimenea y porche, árboles de dos copas, partículas de viento en la caída e impactos con polvo y fogonazo.
 - Los rivales son de la máquina: no hay juego en línea contra personas reales.
 - Si un móvil muy justo va lento, cierra otras apps y juega en horizontal con el brillo moderado.
 
