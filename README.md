@@ -23,6 +23,7 @@ Battle Royale 3D en tercera persona para jugar en el móvil, en horizontal, sin 
 - **COGER:** recoger el botín cercano. **CURAR:** usar un botiquín.
 - **⇄ CAMBIAR:** rotar entre las armas de tu mochila. **🎒 MOCHILA:** ver tus armas, elegir la de en mano y usar piezas.
 - **⚒️ FUSIONAR:** aparece cuando llevas dos armas iguales; fúndelas en la rareza siguiente.
+- **⚙️ OPCIONES:** botón bien visible junto a **JUGAR** en la pantalla de inicio, que ahora cabe entera en horizontal en pantallas bajas; ahí eliges el modo del botón de apuntar.
 - **⛶ PANTALLA COMPLETA:** al pulsar **JUGAR** el juego pide pantalla completa y horizontal; con este botón, visible en el menú y durante la partida, puedes entrar o salir cuando quieras. Si Chrome no lo permite, instálalo como app: Chrome > tres puntos ⋮ > **Instalar y crear acceso directo**, y abrirá a pantalla completa siempre.
 - En ordenador: WASD, arrastrar con el ratón (o flechas arriba/abajo para mirar), espacio para disparar, C apuntar por la mira según el modo, X agacharse, Z tumbarse, V saltar, E coger, G abrir puerta, O opciones, H curar, Q cambiar, F fusionar, I mochila, 1-6 elegir arma.
 
