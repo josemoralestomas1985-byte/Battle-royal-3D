@@ -2,6 +2,10 @@
 
 Battle Royale 3D en tercera persona para jugar en el móvil, en horizontal, sin instalar nada desde el navegador o como app instalable (PWA).
 
+## Novedad v18 · Gráficos cinematográficos
+
+Salto visual sobre la v17 sin cambiar la jugabilidad: hora dorada con sol cálido y halo grande, cielo degradado azul intenso a horizonte naranja, niebla con profundidad, viñeta cinematográfica y color más saturado; terreno verde vivo con flores de colores, hierba alta y arbustos instanciados por todo el pueblo; fachadas de colores vivos con rótulos luminosos genéricos, toldos de colores y ventanas cálidas encendidas; farolas con globo luminoso en las calles, asfalto oscuro con líneas amarillas, trazadoras más gruesas y partículas de impacto más grandes. Modo Rendimiento sin sombras mantenido.
+
 ## Cómo se juega
 
 1. El avión cruza el mapa: pulsa **SALTAR** cuando quieras, mira cómo se aleja, cae en caída libre hasta que se abre el paracaídas y dirige el descenso con el joystick viendo el pueblo desde arriba.
@@ -20,7 +24,6 @@ Battle Royale 3D en tercera persona para jugar en el móvil, en horizontal, sin 
 - **🔦 LUZ:** linterna con foco real hacia donde miras, para el atardecer, el anochecer y el interior de las casas. Sin batería: enciéndela y apágala cuando quieras. Ojo: al anochecer, con la linterna encendida los rivales te detectan un poco antes (un 18% más de alcance), así que a veces compensa apagarla e ir a oscuras.
 - **🎯 APUNTAR, dos modos en ⚙️ OPCIONES** (se guardan en el móvil): **Modo 1**, botón colocable donde quieras —en Opciones, «Mover botón APUNTAR», arrástralo a cualquier parte y guarda la posición— y conmutador: pulsas y se queda apuntando, pulsas otra vez y deja de apuntar. **Modo 2**, botón junto al joystick izquierdo: manténlo pulsado para apuntar y al soltar deja de apuntar. En los dos modos, al apuntar mueves la vista arrastrando en el lado derecho de la pantalla, en primera persona por la mira de tu arma como en Call of Duty, con zoom y mucha más precisión según el arma y su rareza —francotirador, rifle de precisión y ballesta con visor totalmente transparente en el centro y retícula fina con hueco central, para ver a través de la mirilla al objetivo y lo que lo rodea, sin negro opaco ni el arma tapando, y rifles con mira de 2x—; el arma queda baja a la derecha o desaparece tras el visor para no tapar al enemigo, y apuntando te mueves más lento. En ordenador, tecla C según el modo elegido.
 - **🚪 ABRIR/CERRAR PUERTA:** aparece al acercarte a la puerta de una casa. No se atraviesan paredes ni puertas cerradas; dentro de las casas hay botín. Los rivales también abren puertas.
-- **💣 GRANADA / 💨 HUMO:** lanzar granada de fragmentación o de humo hacia donde miras (teclas B y N en ordenador).
 - **DISPARO:** disparar (mantén para el rifle; toca a cada tiro con pistola, escopeta y francotirador).
 - **COGER:** recoger el botín cercano. **CURAR:** usar un botiquín.
 - **⇄ CAMBIAR:** rotar entre las armas de tu mochila. **🎒 MOCHILA:** ver tus armas, elegir la de en mano y usar piezas.
@@ -62,14 +65,6 @@ Cada arma aparece con una **rareza** —básica (blanco), especial (verde), rara
 
 **Piezas específicas de cada arma:** por el mapa hay **silenciadores** 🤫 (mucho menos ruido: los rivales te oyen solo de cerca), **culatas** 🪵 (menos retroceso y dispersión), **cargadores grandes** 📦 (+50%), **miras mejoradas** 🔭 (más zoom y precisión), **empuñaduras** ✊ (dispara y recarga más rápido) y **cañones largos** 📏 (más alcance y daño). Cada pieza solo sirve para su arma concreta —por ejemplo, «Silenciador para Rifle»—: al recogerla se equipa en esa arma si la llevas; si aún no la tienes, queda guardada en la mochila y se equipa sola cuando la cojas. Se ven en el HUD y en la mochila, y **se conservan al fusionar**. Además quedan las piezas genéricas 🔧 de la mochila, que mejoran un atributo del arma en mano. Los rivales también recogen armas de rarezas variadas, abren puertas y fusionan las suyas.
 
-## Arranque seguro, airdrop y granadas (v18)
-
-- **Arranque fiable:** el motor 3D (Three.js r128) va **incrustado en el propio `index.html`**, sin depender de ningún CDN. Al abrir se ve una **pantalla de carga con progreso** por pasos; si algo falla, aparece un **mensaje de error claro en pantalla con botón REINTENTAR** (que limpia la caché y recarga), nunca una pantalla muerta. La caché del service worker es **v18**.
-- **📦 Caja de suministros aérea (airdrop):** durante la partida cae una caja con paracaídas dentro de la zona, con aviso en pantalla, marca 📦 pulsante en el minimapa y **columna de humo rojo** al tocar suelo. Junto a la caja hay botín bueno: arma legendaria o perfecta, chaleco, botiquín, munición y granadas. Se repite cada cierto tiempo mientras queden jugadores.
-- **💣 Granadas de fragmentación y 💨 de humo:** recogibles en casas, campo y caja aérea; empiezas con una de cada. Botones táctiles **💣 GRANADA** y **💨 HUMO** con contador (en ordenador, teclas **B** y **N**). La de fragmentación explota con daño por distancia —también te puede dañar a ti— y la de humo crea una cortina que **bloquea la visión de los rivales** durante unos segundos.
-- **📋 Resumen de fin de partida:** al terminar ves posición, eliminaciones, daño hecho, tiempo en partida y tu récord (mejor puesto, bajas, daño y victorias), guardado en el móvil.
-- Marcador visible **V18 · AIRDROP Y GRANADAS** en menú y partida. Se mantienen 40 jugadores, avatar, edificios/puertas/escaleras, posturas, dos modos de apuntado, sonido direccional, atardecer/linterna, LOD y modo Rendimiento. Los 13 modelos de armas realistas y los cofres/piezas/skins siguen pendientes de aprobación y **no** están integrados.
-
 ## Proporción y cámara (v17)
 
 - **Personaje proporcionado:** altura y escala coherentes con puertas, escaleras y arma; piernas, torso, brazos y cabeza equilibrados en unas 6,9 cabezas, sin aspecto cabezón ni de robot. La misma proporción se aplica a tu avatar y a los 39 rivales, conservando personalización y LOD por distancia.
@@ -105,7 +100,7 @@ Los **22 edificios se pueden entrar**: **9 casas de 1 piso, 8 de 2 plantas, 4 ed
 
 ## Técnica y límites honestos
 
-- Un solo `index.html` autocontenido con Three.js r128 incrustado: no depende de ningún CDN. Pantalla de carga con progreso y error visible con reintento si algo falla; service worker v18 para jugar también sin conexión tras la primera carga.
+- Un solo `index.html` con Three.js desde CDN (única dependencia externa): la primera vez necesita conexión para cargar el motor 3D; después queda en caché.
 - Motor gráfico **realista pero muy fluido** para móvil: **sombras suaves reales** del sol que siguen al jugador, materiales estándar con rugosidad y relieve (bump), y texturas procedurales de 512 px generadas en el propio juego y compartidas con caché —hierba y tierra mezcladas en el terreno, asfalto con grietas y bordillos, estuco y ladrillo en las casas, teja en los porches, madera con veta en puertas, suelos y escaleras, paredes interiores, cristal con reflejo en las ventanas, corteza y follaje en los árboles, piedra en rocas y montañas y agua animada en el lago—. Sin archivos externos ni postprocesado pesado: geometría y materiales reutilizados, peldaños/ventanas/barandillas instanciados, interiores que solo se dibujan de cerca, sombras contenidas alrededor del jugador y **resolución adaptable**: si el móvil baja de rendimiento, el juego reduce un poco la resolución para mantener la fluidez y la recupera cuando puede. En ⚙️ OPCIONES, **Realista** (con sombras) o **Rendimiento** (sin sombras pesadas, se sigue viendo bien). Coherente con el ciclo día-atardecer y la linterna.
 - Los rivales son de la máquina: no hay juego en línea contra personas reales.
 - Si un móvil muy justo va lento, cierra otras apps y juega en horizontal con el brillo moderado.
