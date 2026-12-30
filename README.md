@@ -13,7 +13,7 @@ Battle Royale 3D en tercera persona para jugar en el móvil, en horizontal, sin 
 
 - **Joystick izquierdo:** andar a ritmo normal; solo **esprintas** si lo adelantas a fondo del todo. En ordenador, Mayúsculas para esprintar.
 - **Arrastrar en la parte derecha de la pantalla:** girar la cámara y mirar mucho más arriba y más abajo.
-- **Cámara en tercera persona estilo Fortnite:** cerca y baja, con el personaje grande a la izquierda de la pantalla y el centro libre para ver y apuntar; al esprintar se abre un poco y si hay una pared o casa detrás se acerca para no meterse dentro. Al apuntar pasa a primera persona por la mira, como hasta ahora.
+- **Cámara en tercera persona amplia:** personaje desplazado a la izquierda, centro y mira libres, FOV amplio sin deformar, anticipación suave al girar y correr, colisión con paredes sin atravesarlas y encuadre más cercano en interiores y escaleras. Al apuntar con armas normales la cámara se coloca sobre el hombro con zoom suave y sigues viendo a tu personaje; francotirador, rifle de precisión y ballesta usan visor transparente.
 - **🧎 AGACHARSE:** posición de ataque agachado —rodilla en tierra al apuntar, avance agachado al moverte—, con precisión y estabilidad intermedias, menos retroceso y peor detección enemiga que de pie. Puedes estar agachado, avanzar y apuntar; pulsa otra vez para ponerte de pie.
 - **🌿 TUMBARSE:** boca abajo tipo marine, apoyado en los antebrazos con la cabeza levantada y el arma al frente: puedes apuntar y avanzar arrastrándote. Es la postura más precisa y estable —menos dispersión, mucho menos retroceso y más impactos en la cabeza— y la que peor detectan los rivales; en las **zonas de hierba alta** del mapa, tumbado casi no te ven. Empujar el joystick a fondo tumbado o agachado **no te levanta**: es tu avance más rápido en esa postura, arrastrándote o en avance agachado, y puedes apuntar y disparar sin levantarte. Solo te levantas pulsando otra vez la postura o saltando.
 - **⬆ SALTO:** saltar en el suelo (también te levanta si estás agachado o tumbado).
@@ -60,6 +60,14 @@ Cada arma aparece con una **rareza** —básica (blanco), especial (verde), rara
 **Fusión:** si llevas **dos armas del mismo tipo y la misma rareza**, aparece el botón **⚒️ FUSIONAR** y se funden en una de la rareza siguiente: 2 básicas → especial → rara → legendaria → **perfecta**, que es el tope y brilla en dorado. Al fusionar se conserva lo mejor de ambas armas y puede ganar una mejora nueva. Tu mochila guarda hasta **6 armas**.
 
 **Piezas específicas de cada arma:** por el mapa hay **silenciadores** 🤫 (mucho menos ruido: los rivales te oyen solo de cerca), **culatas** 🪵 (menos retroceso y dispersión), **cargadores grandes** 📦 (+50%), **miras mejoradas** 🔭 (más zoom y precisión), **empuñaduras** ✊ (dispara y recarga más rápido) y **cañones largos** 📏 (más alcance y daño). Cada pieza solo sirve para su arma concreta —por ejemplo, «Silenciador para Rifle»—: al recogerla se equipa en esa arma si la llevas; si aún no la tienes, queda guardada en la mochila y se equipa sola cuando la cojas. Se ven en el HUD y en la mochila, y **se conservan al fusionar**. Además quedan las piezas genéricas 🔧 de la mochila, que mejoran un atributo del arma en mano. Los rivales también recogen armas de rarezas variadas, abren puertas y fusionan las suyas.
+
+## Proporción y cámara (v17)
+
+- **Personaje proporcionado:** altura y escala coherentes con puertas, escaleras y arma; piernas, torso, brazos y cabeza equilibrados en unas 6,9 cabezas, sin aspecto cabezón ni de robot. La misma proporción se aplica a tu avatar y a los 39 rivales, conservando personalización y LOD por distancia.
+- **Animación más natural:** zancada según velocidad, inclinación al correr, balanceo de torso, cabeza siguiendo la vista, pose de salto, aterrizaje, avance agachado, arrastre tumbado tipo marine, trepa por escalera vertical y paracaídas.
+- **Visión de cámara:** FOV amplio, personaje a la izquierda sin tapar el centro ni la mira, distancia y altura cómodas, anticipación suave al girar/correr, colisión con paredes, interiores sin clipping y posturas agachado/tumbado visibles.
+- **Apuntado sobre el hombro:** zoom suave manteniendo visible al personaje con armas normales; los visores de francotirador, precisión y ballesta siguen transparentes.
+- Marcador visible **V17 · PROPORCIÓN Y CÁMARA** en menú y partida.
 
 ## Gráficos cinematográficos (v16)
 
