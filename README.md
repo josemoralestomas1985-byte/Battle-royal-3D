@@ -61,6 +61,16 @@ Cada arma aparece con una **rareza** —básica (blanco), especial (verde), rara
 
 **Piezas específicas de cada arma:** por el mapa hay **silenciadores** 🤫 (mucho menos ruido: los rivales te oyen solo de cerca), **culatas** 🪵 (menos retroceso y dispersión), **cargadores grandes** 📦 (+50%), **miras mejoradas** 🔭 (más zoom y precisión), **empuñaduras** ✊ (dispara y recarga más rápido) y **cañones largos** 📏 (más alcance y daño). Cada pieza solo sirve para su arma concreta —por ejemplo, «Silenciador para Rifle»—: al recogerla se equipa en esa arma si la llevas; si aún no la tienes, queda guardada en la mochila y se equipa sola cuando la cojas. Se ven en el HUD y en la mochila, y **se conservan al fusionar**. Además quedan las piezas genéricas 🔧 de la mochila, que mejoran un atributo del arma en mano. Los rivales también recogen armas de rarezas variadas, abren puertas y fusionan las suyas.
 
+## Gráficos cinematográficos (v16)
+
+- **Iluminación y color de shooter móvil:** sol cálido más intenso con sombras suaves de mayor resolución, luz de relleno azulada, cielo con degradado más profundo, niebla atmosférica, viñeta cinematográfica y más saturación/contraste. El atardecer y la linterna siguen funcionando igual.
+- **Mundo más denso y variado:** más árboles —con copas cónicas y redondas—, rocas, hierba, arbustos y flores, todo instanciado para mantener la fluidez. Nuevos elementos de escenario: barreras de hormigón, cajas, barriles y farolas junto a las carreteras.
+- **Edificios con más detalle:** ventanas con alféizar, toldos, balcones, macetas, rótulos luminosos, aparatos de aire acondicionado, bajantes y cornisas de teja. Se mantienen los 22 edificios entrables de 1 a 4 plantas, puertas automáticas/manuales, escaleras interiores y escaleras verticales.
+- **Personajes tácticos:** conjuntos con textura de camuflaje en chaleco, pantalón y mochila, rodilleras, hombreras, bolsillos, correas, radio con antena y acentos de color. Cada rival conserva su avatar variado y el detalle por distancia (LOD).
+- **Arma y efectos:** arma en mano y vista de apuntado más detalladas —raíl superior, guardamanos, cargador con nervios, freno de boca y mira con lente—, trazadoras con núcleo luminoso y destello de impacto, más partículas de polvo/impacto y fogonazo más intenso. No se han integrado los modelos de armas en vista previa pendientes de aprobación.
+- **HUD más limpio:** paneles oscuros con borde ámbar, minimapa con carreteras, edificios y norte, barra de vida segmentada, botones tácticos con sombra y marcador visible **v16** en menú y partida.
+- **Rendimiento:** se mantiene el presupuesto realista pero fluido para el Samsung SM-A175F: instanciado, materiales/texturas compartidos, LOD de personajes, interiores cercanos, sombras contenidas y resolución adaptable; modo Rendimiento sin sombras pesadas.
+
 ## Avatar, 40 jugadores y edificios (v15)
 
 - **🧍 Tu avatar a tu manera:** desde el menú, **MI AVATAR** abre una vista previa 3D que puedes girar arrastrando. Elige tono de piel, peinado (corto, rapado, melena, coleta o gorra), color de pelo, conjunto de ropa (Explorador, Urbano, Desierto, Táctico negro o Deportivo) y color de acento, o pulsa 🎲 **ALEATORIO**. Al guardar queda en tu móvil para las siguientes partidas.
