@@ -2,6 +2,10 @@
 
 Battle Royale 3D en tercera persona para jugar en el móvil, en horizontal, sin instalar nada desde el navegador o como app instalable (PWA).
 
+## Novedad v20 · Armas y cofres
+
+**15 armas con modelo 3D propio** en mano, al apuntar y en el botín: pistola, revólver con tambor, escopeta de corredera de madera, subfusil, rifle, rifle de ráfaga con bípode, ametralladora con caja de munición, francotirador con visor grande, ballesta con arco y cuerda, carabina de madera, fusil, rifle de precisión, escopeta automática con tambor y dos armas nuevas raras: **lanzagranadas** (un tiro, proyectil con arco y daño en área, munición escasa) y **pistola de bengalas** (marca a los rivales cercanos en el minimapa unos segundos). Las piezas equipadas se ven en el arma: silenciador, mira, cargador grande, culata, cañón largo y empuñadura. **Cofres 🧰 normales y 🏆 dorados** repartidos por el mapa: acércate y pulsa **ABRIR COFRE**; dentro, piezas que se equipan solas en tu arma compatible (o quedan guardadas), munición y botiquines, y en los dorados dos piezas y un arma rara o mejor. Las armas de mejor rareza pueden traer piezas ya incorporadas (especial a veces 1, rara 1-2, legendaria 2-3, perfecta 3-4), visibles en el HUD y la mochila; al fusionar, las piezas se unen sin duplicarse.
+
 ## Novedad v19 · Caja aérea y granadas
 
 Jugabilidad sobre los gráficos de la v18: **caja aérea 📦** que cae con paracaídas dentro de la zona, con aviso en pantalla, marca pulsante en el minimapa y humo rojo al aterrizar; dentro, arma rara o legendaria, chaleco, casco, 2 botiquines, munición y granadas — y algunos rivales irán a por ella. **Granadas 💣 de fragmentación** (daño según distancia, también te puede dañar a ti) y **💨 de humo** (nube que tapa la visión unos 14 segundos y despista a los rivales), recogibles en el botín, con contador en sus botones y trayectoria visible al lanzar. Casco 🪖 recogible que reduce el daño en la cabeza. **Resumen de fin de partida**: posición, eliminaciones, daño hecho, tiempo sobrevivido y mejor posición guardada, con botón OTRA PARTIDA.
